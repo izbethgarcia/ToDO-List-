@@ -1,0 +1,14 @@
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/bin/Debug/net9.0/Frontend
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/bin/Debug/net9.0/Frontend.deps.json
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/bin/Debug/net9.0/Frontend.runtimeconfig.json
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/bin/Debug/net9.0/Frontend.dll
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/bin/Debug/net9.0/Frontend.pdb
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/Frontend.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/Frontend.AssemblyInfoInputs.cache
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/Frontend.AssemblyInfo.cs
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/Frontend.csproj.CoreCompileInputs.cache
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/Frontend.dll
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/refint/Frontend.dll
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/Frontend.pdb
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/Frontend.genruntimeconfig.cache
+/Users/lizbethgarcia/Library/Mobile Documents/com~apple~CloudDocs/Dev209/Hw4/Frontend/obj/Debug/net9.0/ref/Frontend.dll

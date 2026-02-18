@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>💖 Todo List 💖</h1>
+
+
+<section>
+    <h2>Register</h2>
+    <form id="registerForm">
+        <input type="text" id="registerUsername" placeholder="Username" required>
+        <input type="password" id="registerPassword" placeholder="Password" required>
+        <button type="submit">Register</button>
+    </form>
+</section>
+
+
+<section>
+    <h2>Login</h2>
+    <form id="loginForm">
+        <input type="text" id="loginUsername" placeholder="Username" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+</section>
+
+<button id="logoutBtn" style="display:none;">Logout</button>
+
+
+<section id="todoSection" style="display:none;">
+    <h2>Create A Todo</h2>
+    <form id="todoForm">
+        <input type="text" id="todoTitle" placeholder="Title" required>
+        <input type="text" id="todoDescription" placeholder="Description">
+        <button type="submit">Add Todo</button>
+    </form>
+
+    <h2>Your Todos</h2>
+    <ul id="todoList"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
